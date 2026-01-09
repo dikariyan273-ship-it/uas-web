@@ -1,0 +1,256 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0A2647;
+  color: white;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+}
+
+.logo-text {
+  font-weight: 600;
+  font-size: 1.2em;
+}
+
+.navbar nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #FFB100;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(-45deg, #0A2647, #2C74B3, #205295, #144272);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  height: calc(100vh - 70px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #FFB100;
+}
+
+.hero p {
+  font-size: 1.1em;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background-color: #FFB100;
+  color: #0A2647;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffca3a;
+  transform: scale(1.05);
+}
+
+/* Materi */
+.materi {
+  padding: 40px 0;
+  min-height: 100vh;
+}
+
+.materi h2 {
+  color: #0A2647;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.materi-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  padding: 0 40px;
+}
+
+.materi-item {
+  background: white;
+  width: 100%;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  cursor: pointer;
+  text-align: center;
+}
+
+.materi-item:hover {
+  background: linear-gradient(135deg, #2C74B3, #0A2647);
+  color: white;
+  transform: translateY(-5px);
+}
+
+/* Materi Detail */
+.materi-detail {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 30px;
+  min-height: 80vh;
+}
+
+.btn-back {
+  background-color: #0A2647;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.btn-back:hover {
+  background-color: #2C74B3;
+}
+
+/* Tentang */
+.tentang {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  min-height: 100vh;
+}
+
+.tentang h2 {
+  color: #0A2647;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.tentang .info {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.tentang ul {
+  margin: 10px 0 20px 20px;
+}
+
+/* Footer */
+footer {
+  background-color: #0A2647;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+/* Transisi antar section */
+.section {
+  display: none;
+}
+
+.section:not(.hidden) {
+  display: block;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2em;
+  }
+
+  .materi-list {
+    grid-template-columns: 1fr;
+    padding: 0 20px;
+  }
+}
+
+#materi-content {
+  white-space: pre-line;
+  line-height: 1.6;
+  font-size: 1.05em;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+/* Efek transisi antar section */
+.section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  display: none;
+}
+
+.section.active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  display: none;
+}
+
+.section.active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hidden {
+  display: none;
+}

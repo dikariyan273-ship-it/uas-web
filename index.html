@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media Pembelajaran Sistem Operasi</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo-container">
+      <img src="img/logo.png" alt="Logo Sistem Operasi" class="logo-img">
+      <div class="logo-text">Sistem Operasi</div>
+    </div>
+    <nav>
+      <a href="#" id="nav-beranda"><i class="fa-solid fa-house"></i> Beranda</a>
+      <a href="#" id="nav-materi"><i class="fa-solid fa-book"></i> Materi</a>
+      <a href="#" id="nav-tentang"><i class="fa-solid fa-circle-info"></i> Tentang</a>
+    </nav>
+  </header>
+
+  <!-- Beranda -->
+  <section id="beranda" class="hero section">
+    <div class="hero-content">
+      <h1>Media Pembelajaran <span>Sistem Operasi</span></h1>
+      <p>Pelajari konsep dasar dan mekanisme kerja sistem operasi dengan cara yang interaktif dan mudah dipahami.</p>
+      <a href="#" id="btnMulai" class="btn">Mulai Belajar</a>
+    </div>
+  </section>
+
+  <!-- Materi -->
+  <section id="materi" class="materi section hidden">
+    <h2>Daftar Materi</h2>
+    <div class="materi-list">
+      <div class="materi-item" data-materi="1">Pengantar Sistem Operasi</div>
+      <div class="materi-item" data-materi="2">Manajemen Proses</div>
+      <div class="materi-item" data-materi="3">Penjadwalan CPU</div>
+      <div class="materi-item" data-materi="4">Manajemen Memori</div>
+      <div class="materi-item" data-materi="5">Sistem Berkas</div>
+      <div class="materi-item" data-materi="6">Manajemen I/O</div>
+      <div class="materi-item" data-materi="7">Deadlock</div>
+      <div class="materi-item" data-materi="8">Keamanan dan Proteksi</div>
+      <div class="materi-item" data-materi="9">Virtualisasi</div>
+      <div class="materi-item" data-materi="10">Studi Kasus Sistem Operasi Modern</div>
+    </div>
+  </section>
+
+  <!-- Materi Detail -->
+  <section id="materi-detail" class="materi-detail section hidden">
+    <button id="backBtn" class="btn-back">← Kembali</button>
+    <h2 id="materi-title"></h2>
+    <p id="materi-content"></p>
+  </section>
+
+  <!-- Tentang -->
+  <section id="tentang" class="tentang section hidden">
+    <button id="backTentang" class="btn-back">← Kembali</button>
+    <h2>Tentang Mata Kuliah Sistem Operasi</h2>
+    <p>Mata kuliah ini membahas konsep dasar sistem operasi, termasuk bagaimana sistem mengelola perangkat keras, memori, proses, dan berkas. Mahasiswa diharapkan memahami peran sistem operasi sebagai penghubung antara pengguna dan perangkat keras komputer, serta mampu menjelaskan mekanisme kerja di balik sistem operasi modern.</p>
+    <div class="info">
+      <h3>Tujuan Pembelajaran</h3>
+      <ul>
+        <li>Memahami fungsi utama dan komponen sistem operasi.</li>
+        <li>Mampu menjelaskan konsep manajemen proses, memori, dan berkas.</li>
+        <li>Mampu menganalisis algoritma penjadwalan CPU dan strategi pengelolaan sumber daya.</li>
+        <li>Mengenal sistem operasi modern seperti Linux, Windows, dan Android.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Media Pembelajaran Sistem Operasi</p>
+    <p>Nama: Dika Riyan Fadila | NIM: 231011402100</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
